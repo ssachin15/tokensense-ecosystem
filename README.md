@@ -125,7 +125,7 @@ MIT
 
 ## 👤 Author
 
-[Your Name]
+Sachin Singh
 
 ---
 
